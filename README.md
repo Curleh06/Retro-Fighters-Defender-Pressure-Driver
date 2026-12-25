@@ -1,4 +1,4 @@
-# Retro Fighters Defender Pressure Driver
+# Retro Fighters Defender Pressure Sensitivity Driver
 
 This Windows 11 x64 driver lets PCSX2 and RPCS3 read button pressure from the original Retro Fighters Defender through its included USB receiver. No PS2-to-USB adapter is needed.
 
