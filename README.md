@@ -11,6 +11,6 @@ This Windows 11 x64 driver lets PCSX2 and RPCS3 read button pressure from the or
 
 The official receiver worked in analog DirectInput mode (`2563:0575`, revision `0100`). One third-party receiver also worked but sometimes lost input.
 
-I used AI to write the driver and tested it on my own hardware.
+I used OpenAI Codex to write the driver and tested it on my own hardware.
 
 [Build and setup](BUILD.md) · [MIT license](LICENSE) · [Credits](THIRD-PARTY-NOTICES.md)
