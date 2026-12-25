@@ -12,7 +12,7 @@ The build produces an unsigned driver package. It does not install it. The [inst
 
 ## Controller setup
 
-With the driver installed, plug in the receiver and turn on the controller. If Windows shows an Xbox 360 controller, hold Home for about three seconds and release to switch modes. If input drops out on a hub, try a direct USB port.
+With the driver installed, plug in the receiver and turn on the controller. Use **analog DirectInput (DInput)** for pressure-sensitive buttons, not XInput or digital DInput. If Windows shows an Xbox 360 controller, hold Home for about three seconds and release to switch modes. If input drops out on a hub, try a direct USB port.
 
 - **PCSX2** — Select SDL, PS3 Controller and DualShock 2. The [optional profile](installer/Retro%20Fighters%20Defender.ini) maps pressure to axes on SDL-0 and filters out other controller IDs.
 - **RPCS3** — Select the DualShock 3 handler and DS3 Pad #1.
